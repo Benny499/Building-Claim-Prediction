@@ -167,6 +167,11 @@ Imbalanced-learn
 
 This project successfully delivers a full machine learning pipeline to predict building insurance claims. The final model provides a data-driven approach to identifying high-risk buildings, helping insurers move from reactive claim handling to proactive risk management.
 
+
 Author: Benjamin Gwatana
+
+
 Project Type: Machine Learning Capstone
+
+
 Focus Area: Insurance Risk Prediction
